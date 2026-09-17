@@ -32,6 +32,15 @@ I am a software engineer focused on building resilient infrastructure and intell
 * **SecureNet:** Private infrastructure projects focused on data privacy and network resilience.
 * **Mobile-Py:** Python-based Android tools for specialized data tracking and simplifying life.
 
+### 📌 Featured Repositories
+| Repo | Description |
+| :--- | :--- |
+| [TunK](https://github.com/efrom-K/TunK) | VLESS/Trojan/Shadowsocks VPN client for Windows (Tauri + Rust), REALITY TLS support |
+| [Kennimarket](https://github.com/efrom-K/Kennimarket) | Local lead-gen pipeline (Telegram + 2GIS -> local LLM -> SQLite/CSV) |
+| [kennitoring](https://github.com/efrom-K/kennitoring) | Lightweight system & Docker monitoring for edge/homelab nodes |
+| [Browser_Agent](https://github.com/efrom-K/Browser_Agent) | Autonomous browser-driving AI agent (Playwright + any Anthropic-compatible LLM) |
+| [VetAI](https://github.com/efrom-K/VetAI) | Clinical decision support system for veterinary diagnostics (TensorFlow) |
+
 ### 🌐 Languages
 * **Russian:** Native
 * **English:** C1 (Advanced)
