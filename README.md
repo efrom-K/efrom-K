@@ -1,55 +1,53 @@
-# Efim Romanchenko (efrom-K) 👋
+# Hi, I'm Efim Romanchenko
 
-**DevOps Engineer | Network Security Specialist | BioTech Researcher**
+**Head of IT · Infrastructure & DevOps Engineer · Applied AI**
 
-I am a software engineer focused on building resilient infrastructure and intelligent systems. Currently finishing my degree at **Russian Biotechnological University (Rosbiotech)**, bridging the gap between Information Technology and Veterinary Science.
+I build reliable IT infrastructure, business software, and practical AI systems. My work spans corporate infrastructure and IT operations, custom CRM development, network security, automation, and performance optimization.
 
----
+I graduated from the **Russian Biotechnological University (Rosbiotech)** with a Specialist degree, bringing a background in veterinary science to my applied machine learning research.
 
-### 🛠 Technical Expertise
-* **Network Security & Infrastructure:** * Advanced traffic tunneling and protocol obfuscation (Xray/Reality, VLESS, WireGuard).
-    * Network architecture security, encryption, and resilient proxying.
-    * Home lab administration (OpenWRT, Docker, Ubuntu Server).
-* **Software Development:** * Python (FastAPI, TensorFlow, Matplotlib, Streamlit).
-    * Mobile development (Android apps via Buildozer/Kivy).
-    * Automation & Orchestration (Ansible, Portainer).
+## What I work on
 
-### 🧠 Artificial Intelligence & Machine Learning
-*Building smart kernels and deploying intelligent infrastructure.*
-* **Frameworks & Libraries:** TensorFlow, Keras, Pandas, NumPy.
-* **AI Ops:** Hardware-accelerated inference (NVIDIA CUDA/cuDNN), mixed-precision computing, model optimization for heterogeneous environments.
-* **Self-Hosted AI:** Deploying and managing local AI services (OpenClaw, PicoClaw), custom bot architectures on private server nodes.
-* **Vibe Coding:** Proficiency in high-speed, iterative prototyping and leveraging AI tools to accelerate the development lifecycle.
+- **Infrastructure & DevOps:** Linux and Windows Server, Active Directory, VMware, Docker, monitoring, backups, networking, secure remote administration, and service reliability.
+- **Software engineering:** Python, Rust, JavaScript/TypeScript, PostgreSQL, SQLite, REST APIs, automation, and full-stack business applications.
+- **Business systems:** CRM architecture, role-based access, document workflows, commercial real estate operations, web interfaces, and Android development.
+- **Applied AI:** computer vision, TensorFlow, PyTorch, local LLMs, AI-assisted workflows, model evaluation, and inference optimization.
 
-### 🛡️ Linux & Infrastructure Administration
-*Managing resilient systems from home servers to network gateways.*
-* **Server Management:** Architecting home-lab environments on **Ubuntu Server**. Deep knowledge of Docker containerization, Portainer, and system monitoring (Cockpit, Dashdot).
-* **Networking:** Configuring **OpenWRT** on Xiaomi AX3000T. Expertise in traffic obfuscation, protocol tunneling (Xray/Reality, WireGuard), and secure Samba/FileBrowser setups.
-* **Infrastructure-as-a-Service:** Managing specialized dashboards (Homarr) and ensuring 24/7 availability of critical private services.
+<p>
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-202020?style=flat-square&logo=linux&logoColor=white" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+</p>
 
-### 🌿 Key Projects
-* **VetAI:** An AI-based diagnostic assistant for veterinary medicine (Graduation Thesis).
-* **SecureNet:** Private infrastructure projects focused on data privacy and network resilience.
-* **Mobile-Py:** Python-based Android tools for specialized data tracking and simplifying life.
+## Featured projects
 
-### 📌 Featured Repositories
-| Repo | Description |
-| :--- | :--- |
-| [TunK](https://github.com/efrom-K/TunK) | VLESS/Trojan/Shadowsocks VPN client for Windows (Tauri + Rust), REALITY TLS support |
-| [Kennimarket](https://github.com/efrom-K/Kennimarket) | Local lead-gen pipeline (Telegram + 2GIS -> local LLM -> SQLite/CSV) |
-| [kennitoring](https://github.com/efrom-K/kennitoring) | Lightweight system & Docker monitoring for edge/homelab nodes |
-| [Browser_Agent](https://github.com/efrom-K/Browser_Agent) | Autonomous browser-driving AI agent (Playwright + any Anthropic-compatible LLM) |
-| [VetAI](https://github.com/efrom-K/VetAI) | Clinical decision support system for veterinary diagnostics (TensorFlow) |
+| Project | Focus |
+| --- | --- |
+| [**NocoBase CRM**](https://github.com/efrom-K/nocobase-crm) | Commercial real estate operations CRM, contract lifecycle, departmental dashboards, access control, and document workflows. |
+| [**Kennitoring**](https://github.com/efrom-K/kennitoring) | Lightweight native Rust infrastructure and Docker monitoring for Linux and macOS. |
+| [**VeloTrack**](https://github.com/efrom-K/VeloTrack) | Local computer vision tool for vehicle detection and counting, with model evaluation and benchmarking. |
+| [**VetAI**](https://github.com/efrom-K/VetAI) | Veterinary clinical decision support research prototype, focused on structured input and explainable model hypotheses. |
+| [**Kennimarket**](https://github.com/efrom-K/Kennimarket) | Local-first, AI-assisted commercial real estate research and human-reviewed matching. |
+| [**TunK**](https://github.com/efrom-K/TunK) | Lightweight cross-platform local proxy client with VLESS/TLS support and experimental platform integrations. |
 
-### 🌐 Languages
-* **Russian:** Native
-* **English:** C1 (Advanced)
-* **German:** B1 (Intermediate — currently learning)
+### Engineering with measurable results
 
-### 🎸 Life & Balance
-* **Sound:** Audio production and 7-string guitar recording (Jackson / Ibanez / UA Volt 2 / NUX).
-* **Vision:** Digital photography with Nikon.
-* **Craft:** Technical scale modeling (1:48 fighter aircraft).
+I prefer practical improvements backed by tests and reproducible measurements. For example, the Python-to-Rust migration of [Kennitoring](https://github.com/efrom-K/kennitoring) reduced median server-process memory use from **125.83 MiB to 6.23 MiB** in an earlier Apple M2 benchmark. The [methodology and limitations](https://github.com/efrom-K/kennitoring/blob/main/docs/MEASUREMENTS.md) are documented in the project.
+
+My development approach combines small, maintainable components, explicit access boundaries, local-first processing where useful, and real measurements rather than assumptions.
+
+## Beyond engineering
+
+- **Languages:** Russian (native), English (C1), German (B1, learning).
+- **Music:** audio production and seven-string guitar.
+- **Photography:** digital photography, especially architecture and urban scenes.
+- **Scale modeling:** 1:48 aircraft.
 
 ---
+
 *Building secure systems and searching for harmony in every line of code.*
